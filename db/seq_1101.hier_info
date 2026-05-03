@@ -1,0 +1,14 @@
+|seq_1101
+out << state[2].DB_MAX_OUTPUT_PORT_TYPE
+state[0] << state.DB_MAX_OUTPUT_PORT_TYPE
+state[1] << state.DB_MAX_OUTPUT_PORT_TYPE
+state[2] << state[2].DB_MAX_OUTPUT_PORT_TYPE
+in => nxt.S1.DATAB
+in => nxt.S4.DATAB
+in => Selector1.IN1
+in => Selector0.IN1
+in => nxt.S3.DATAB
+clk => pre~1.DATAIN
+rst_n => pre~3.DATAIN
+
+
